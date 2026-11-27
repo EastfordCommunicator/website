@@ -3,4 +3,5 @@ title: Volunteers Needed
 permalink: "/volunteer/"
 layout: base
 ---
-Treasurer: Pick up checks from the Eastford Post Office twice a week, keep records of transactions. Update ad grid and checks received on Google Sheets after depositing checks. Alert acknowledgement officer of donations. Provide status report at monthly meetings. Attending meetings in person is not necessary. Miscellaneous other duties may arise. 
+
+Please let us know if there is any way in which you would like to volunteer! We'll post new opportunities here, but we're always happy to hear from you if you have any ideas. 
