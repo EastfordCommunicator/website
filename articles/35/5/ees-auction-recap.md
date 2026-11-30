@@ -1,5 +1,5 @@
 ---
-title: Goods & Services Auction nets $XXK for annual Washington D.C. field trip
+title: Goods & Services Auction raises much-needed funds for annual Washington D.C. field trip
 ---
 
 EASTFORD — In its continuing mission to supply funds for the annual
@@ -8,8 +8,7 @@ eighth-grade class, the 19th Annual Goods & Services Auction was held
 Saturday, Nov. 14, at EES, bringing hundreds of residents to the
 school’s gymnasium for a variety of fundraising activities, including a
 live and silent auction, bake sale, food by Pizza 101, raffles, and
-more. As of Wednesday, Nov. 18, according to Auction Co-Chairman Lauren
-Barlow, the auction raised more than $XXK. The next field trip will be
+more. As of press time, the final auction proceeds were not readily available, but all signs pointed to a successful event. The next field trip will be
 in spring 2028, as last year’s trip included both seventh- and
 eighth-grade classes due to class size.
 
