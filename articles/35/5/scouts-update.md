@@ -1,5 +1,5 @@
 ---
-author: What’s New with BSA Scout Troop 92?
+title: What’s New with BSA Scout Troop 92?
 ---
 
 Although I moved to Maine, I am going to keep writing the Troop
