@@ -22,8 +22,6 @@ kids of all ages.
 
 ![](/assets/images/35-5-eastford-trunk-or-treat-7.jpg)
 
-![](/assets/images/35-5-eastford-trunk-or-treat-8.jpg)
-
 ![](/assets/images/35-5-eastford-trunk-or-treat-9.jpg)
 
 ![](/assets/images/35-5-eastford-trunk-or-treat-10.jpg)
