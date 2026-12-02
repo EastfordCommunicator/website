@@ -1,6 +1,6 @@
 ---
 title: MA man dies, Eastford woman injured in Ashford crash
-----
+---
 
 ASHFORD — On Thursday, Nov. 5, at approximately 10:54 p.m., troopers
 from Connecticut State Police Troop C responded to a traffic collision

@@ -31,7 +31,7 @@ Tony Guglielmo held the seat from 1993 to 2018, and Republican Dan
 Champagne held the seat from 2018 to 2022, which then led into Gordon’s
 tenure. At 26 years old, Werstler becomes the youngest current state
 senator in Connecticut by a full decade, behind outgoing 36th District
-Sen. Ryan Fazio (R), 36, who did not seek re-election in order to pursue
+Sen. Ryan Fazio \(R), 36, who did not seek re-election in order to pursue
 a campaign for governor, which he ultimately lost to incumbent Ned
 Lamont.
 
@@ -118,7 +118,7 @@ their campaigns in “respect,” and Boyd, who released a statement on
 Wednesday, Nov. 4, said he was grateful to have earned the district's
 trust.
 
-**“**I am deeply humbled and grateful to the voters across all seven of
+“I am deeply humbled and grateful to the voters across all seven of
 our towns for renewing your trust in me to serve as your state
 representative in Hartford for another two years,” Boyd said. “To earn
 your confidence in every corner of our district is a privilege, and I
@@ -181,7 +181,7 @@ were counted as same-day registrations.
 
 ### Governor/Lieutenant Governor
 
-Ryan Fazio/Matt Corey (R): 458
+Ryan Fazio/Matt Corey \(R): 458
 
 Ned Lamont/Susan Bysiewicz (D): 393
 
@@ -189,11 +189,11 @@ Ned Lamont/Susan Bysiewicz (D): 393
 
 Joe Courtney (D): 441
 
-George Patrick Austin (R): 403
+George Patrick Austin \(R): 403
 
 ### State Senator (35<sup>th</sup> District)
 
-Jeffrey Gordon (R): 475
+Jeffrey Gordon \(R): 475
 
 Ethan Werstler (D): 374
 
@@ -201,7 +201,7 @@ Ethan Werstler (D): 374
 
 Pat Boyd (D): 447
 
-Anthony J. Emilio (R): 392
+Anthony J. Emilio \(R): 392
 
 ### Secretary of the State
 
@@ -211,7 +211,7 @@ Peter Lumaj: 398
 
 Patreasurer
 
-Fred Wilms (R): 442
+Fred Wilms \(R): 442
 
 Erick Russell (D): 396
 
@@ -219,17 +219,17 @@ Erick Russell (D): 396
 
 Sean Scanlon (D): 437
 
-Jennifer S. Tooker (R): 398
+Jennifer S. Tooker \(R): 398
 
 ### Attorney General
 
-John Bolton (R): 421
+John Bolton \(R): 421
 
 William Tong (D): 413
 
 ### Judge of Probate
 
-Gabrielle Labonte (R): 444
+Gabrielle Labonte \(R): 444
 
 Kate Cerrone (D): 389
 
@@ -237,7 +237,7 @@ Kate Cerrone (D): 389
 
 Kathleen Healey (D): 431
 
-Toni Doubleday (R): 398
+Toni Doubleday \(R): 398
 
 ## Local Results By Town
 
@@ -245,137 +245,137 @@ Toni Doubleday (R): 398
 
 #### Ashford
 
-Ethan Werstler (D): 1,077 **✓
+Ethan Werstler (D): 1,077 **✓**
 
-Jeff Gordon (R): 862
+Jeff Gordon \(R): 862
 
 #### Chaplin
 
-Jeff Gordonn (R): 495 **✓
+Jeff Gordonn \(R): 495 **✓**
 
 Ethan Werstler (D): 468
 
 #### Coventry
 
-Ethan Werstler (D): 3,131 **✓
+Ethan Werstler (D): 3,131 **✓**
 
-Jeff Gordon (R): 2,838
+Jeff Gordon \(R): 2,838
 
 #### Eastford
 
-Jeff Gordonn (R): 475 **✓
+Jeff Gordonn \(R): 475 **✓**
 
 Ethan Werstler (D): 374
 
 #### Ellington
 
-Jeff Gordonn (R): 819 **✓
+Jeff Gordonn \(R): 819 **✓**
 
 Ethan Werstler (D): 779
 
 #### Hampton
 
-Jeff Gordonn (R): 446 **✓
+Jeff Gordonn \(R): 446 **✓**
 
 Ethan Werstler (D): 438
 
 #### Stafford
 
-Jeff Gordonn (R): 2,365 **✓
+Jeff Gordonn \(R): 2,365 **✓**
 
 Ethan Werstler (D): 2,352
 
-#Pathompson
+#### Thompson
 
-Jeff Gordonn (R): 291 **✓
+Jeff Gordonn \(R): 291 **✓**
 
 Ethan Werstler (D): 228
 
-#Patolland
+### Tolland
 
-Ethan Werstler (D): 3,725 **✓
+Ethan Werstler (D): 3,725 **✓**
 
-Jeff Gordon (R): 3,240
+Jeff Gordon \(R): 3,240
 
 #### Union
 
-Jeff Gordonn (R): 238 **✓
+Jeff Gordonn \(R): 238 **✓**
 
 Ethan Werstler (D): 192
 
 #### Vernon
 
-Ethan Werstler (D): 6,632 **✓
+Ethan Werstler (D): 6,632 **✓**
 
-Jeff Gordon (R): 4,166
+Jeff Gordon \(R): 4,166
 
 #### Willington
 
-Ethan Werstler (D): 1,195 **✓
+Ethan Werstler (D): 1,195 **✓**
 
-Jeff Gordon (R): 1,178
+Jeff Gordon \(R): 1,178
 
 #### Woodstock
 
-Ethan Werstler (D): 2,128 **✓
+Ethan Werstler (D): 2,128 **✓**
 
-Jeff Gordon (R): 1,881
+Jeff Gordon \(R): 1,881
 
 #### Total
 
 Ethan Werstler (D): 22,719
 
-Jeff Gordon (R): 19,294
+Jeff Gordon \(R): 19,294
 
 ### State House of Representatives (50<sup>th</sup> District)
 
 #### Ashford
 
-Pat Boyd (D): 1,161 **✓
+Pat Boyd (D): 1,161 **✓**
 
-Anthony Emilio (R): 764
+Anthony Emilio \(R): 764
 
 #### Brooklyn
 
-Pat Boyd (D): 1,274 **✓
+Pat Boyd (D): 1,274 **✓**
 
-Anthony Emilio (R): 1,102
+Anthony Emilio \(R): 1,102
 
 #### Eastford
 
-Pat Boyd (D): 447 **✓
+Pat Boyd (D): 447 **✓**
 
-Anthony Emilio (R): 392
+Anthony Emilio \(R): 392
 
 #### Hampton
 
-Pat Boyd (D): 469 **✓
+Pat Boyd (D): 469 **✓**
 
-Anthony Emilio (R): 402
+Anthony Emilio \(R): 402
 
 #### Mansfield
 
-Pat Boyd (D): 804 **✓
+Pat Boyd (D): 804 **✓**
 
-Anthony Emilio (R): 207
+Anthony Emilio \(R): 207
 
 #### Pomfret
 
-Pat Boyd (D): 1,184 **✓
+Pat Boyd (D): 1,184 **✓**
 
-Anthony Emilio (R): 725
+Anthony Emilio \(R): 725
 
 #### Woodstock
 
-Pat Boyd (D): 1,346 **✓
+Pat Boyd (D): 1,346 **✓**
 
-Anthony Emilio (R): 967
+Anthony Emilio \(R): 967
 
 #### Total 
 
 Pat Boyd (D): 6,685
 
-Anthony Emilio (R): 4,559
+Anthony Emilio \(R): 4,559
 
 
 ![Ethan Werstler](/assets/images/35-5-ethan-werstler.jpg)
