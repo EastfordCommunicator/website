@@ -17,7 +17,7 @@ June: 2
 
 ### Real Estate Transactions
 
-May 12: 64 Westford Rd., $450,000, Kevin D. Basto to Colin J.
+May 12: Westford Rd., $450,000, Kevin D. Basto to Colin J.
 Fausnaught
 
 May 20: 113 Ashford Rd., Unit 5, $256,500, John A. Gallagher to Lee
